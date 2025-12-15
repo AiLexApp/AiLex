@@ -6,7 +6,6 @@
     "scminput": false
   },
   "editor.inlineSuggest.enabled": true,
-  "github.copilot.advanced": {},
   "files.autoSave": "afterDelay",
   "editor.formatOnSave": true,
   "editor.suggestSelection": "first",

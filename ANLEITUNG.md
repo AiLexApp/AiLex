@@ -65,7 +65,7 @@ Falls Copilot nicht funktioniert:
 | Vorschlag annehmen | Tab | Tab |
 | Nächster Vorschlag | Alt+] | Option+] |
 | Vorheriger Vorschlag | Alt+[ | Option+[ |
-| Copilot Chat öffnen | Strg+Shift+I | Cmd+Shift+I |
+| Copilot Chat öffnen | Strg+I | Cmd+I |
 | Inline-Vorschlag anfordern | Alt+\ | Option+\ |
 
 Viel Erfolg mit Ihrem Projekt! 🚀
